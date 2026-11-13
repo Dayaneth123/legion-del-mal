@@ -14,10 +14,14 @@
 > — Lex Luthor, fundador
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 ## ¿Quiénes somos? - Remoto
 =======
 ## ¿Quiénes somos? - desde local
 >>>>>>> d841bd7 (docs: agregar quienes somos local)
+=======
+## ¿Quiénes somos? - desde remoto y local
+>>>>>>> 864cafb (fix: solventar conflicto)
 
 Somos la alianza definitiva de supervillanos. Mientras los héroes se dividen entre Metrópolis, Gotham y Nueva York, nosotros hemos hecho lo que ellos jamás lograron: unirnos. DC, Marvel, no importa el universo — aquí solo importa el objetivo.
 
