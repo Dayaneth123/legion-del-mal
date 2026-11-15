@@ -10,7 +10,7 @@
 
 # 🦹‍♂️ La Legión del Mal - Desde Local
 
-### Es una ficha de ADSO apendiendo Git y GitHub
+### Es una ficha de ADSO aprendiendo Git y GitHub
 
 > _"El mundo no se conquista con fuerza bruta, se conquista con un buen plan y control de versiones."_
 > — Lex Luthor, fundador
